@@ -13,8 +13,8 @@ A powerful, containerized media service and Telegram integration tool (powered b
 The core of this project runs via a fully automated Docker container. The latest build statistics are tracked and updated automatically on every successful push to the repository.
 
 - **Name:** `arata74/haha`
-- **Version:** `35759a6` (latest)
-- **Latest Update:** `2026-12-04 01:11:30 GMT+8`
+- **Version:** `f2bbcee` (latest)
+- **Latest Update:** `2026-12-04 17:35:05 GMT+8`
 - **Commit:** docs: auto-update Docker build info in README [skip ci]
 
 ---
