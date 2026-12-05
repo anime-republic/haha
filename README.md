@@ -13,8 +13,8 @@ A powerful, containerized media service and Telegram integration tool (powered b
 The core of this project runs via a fully automated Docker container. The latest build statistics are tracked and updated automatically on every successful push to the repository.
 
 - **Name:** `arata74/haha`
-- **Version:** `0dbae02` (latest)
-- **Latest Update:** `2026-12-05 19:39:16 GMT+8`
+- **Version:** `e7c56a0` (latest)
+- **Latest Update:** `2026-12-06 04:02:54 GMT+8`
 - **Commit:** docs: auto-update Docker build info in README [skip ci]
 
 ---
@@ -64,7 +64,7 @@ To provide the best media experience, we automatically clone and install these e
 | Repository | Latest Commit | Date | Status |
 |---|---|---|---|
 | [walterwhite-69/Miruro-API](https://github.com/walterwhite-69/Miruro-API) | `dfb38a6` v3.0 - curl_cffi bypass, remove auth middleware | 2026-07-03 12:34:09 GMT+8 | Cloned in Docker |
-| [walterwhite-69/Anivexa-API](https://github.com/walterwhite-69/Anivexa-API) | `a9f9bcc` Merge pull request #49 from az4if/main | 2026-12-01 09:03:53 GMT+8 | Cloned in Docker |
+| [walterwhite-69/Anivexa-API](https://github.com/walterwhite-69/Anivexa-API) | `821945a` Rename CONTRIBUTION.md to CONTRIBUTING.md | 2026-12-05 22:58:01 GMT+8 | Cloned in Docker |
 
 ---
 
