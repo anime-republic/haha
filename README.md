@@ -13,8 +13,8 @@ A powerful, containerized media service and Telegram integration tool (powered b
 The core of this project runs via a fully automated Docker container. The latest build statistics are tracked and updated automatically on every successful push to the repository.
 
 - **Name:** `arata74/haha`
-- **Version:** `0eee996` (latest)
-- **Latest Update:** `2026-12-09 11:26:13 GMT+8`
+- **Version:** `6870d98` (latest)
+- **Latest Update:** `2026-12-10 04:13:03 GMT+8`
 - **Commit:** docs: auto-update Docker build info in README [skip ci]
 
 ---
@@ -44,7 +44,7 @@ This project relies on several key Python packages to handle media streaming, da
 | lxml | 5.1.0 | 2024-01-10 |
 | irc | 20.5.0 | 2024-07-14 |
 | nodriver | 0.50.99 | 2026-10-26 |
-| curl_cffi | 0.17.0 | 2026-10-26 |
+| curl_cffi | 0.17.1 | 2026-12-09 |
 | anipy-api | 3.10.0 | 2026-08-11 |
 | anipy-cli | 3.10.0 | 2026-08-11 |
 | cachetools | 5.3.3 | 2024-02-26 |
@@ -63,8 +63,8 @@ To provide the best media experience, we automatically clone and install these e
 
 | Repository | Latest Commit | Date | Status |
 |---|---|---|---|
-| [walterwhite-69/Miruro-API](https://github.com/walterwhite-69/Miruro-API) | `dfb38a6` v3.0 - curl_cffi bypass, remove auth middleware | 2026-07-03 12:34:09 GMT+8 | Cloned in Docker |
-| [walterwhite-69/Anivexa-API](https://github.com/walterwhite-69/Anivexa-API) | `8357ae7` Update README.md | 2026-12-07 19:30:24 GMT+8 | Cloned in Docker |
+| [walterwhite-69/Miruro-API](https://github.com/walterwhite-69/Miruro-API) | Error | Error | Error |
+| [walterwhite-69/Anivexa-API](https://github.com/walterwhite-69/Anivexa-API) | Error | Error | Error |
 
 ---
 
