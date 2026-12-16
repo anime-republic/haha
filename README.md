@@ -13,8 +13,8 @@ A powerful, containerized media service and Telegram integration tool (powered b
 The core of this project runs via a fully automated Docker container. The latest build statistics are tracked and updated automatically on every successful push to the repository.
 
 - **Name:** `arata74/haha`
-- **Version:** `9aee8d2` (latest)
-- **Latest Update:** `2026-12-17 01:03:26 GMT+8`
+- **Version:** `215dd56` (latest)
+- **Latest Update:** `2026-12-17 07:55:20 GMT+8`
 - **Commit:** docs: auto-update Docker build info in README [skip ci]
 
 ---
@@ -63,8 +63,8 @@ To provide the best media experience, we automatically clone and install these e
 
 | Repository | Latest Commit | Date | Status |
 |---|---|---|---|
-| [walterwhite-69/Miruro-API](https://github.com/walterwhite-69/Miruro-API) | Error | Error | Error |
-| [walterwhite-69/Anivexa-API](https://github.com/walterwhite-69/Anivexa-API) | Error | Error | Error |
+| [walterwhite-69/Miruro-API](https://github.com/walterwhite-69/Miruro-API) | `dfb38a6` v3.0 - curl_cffi bypass, remove auth middleware | 2026-07-03 12:34:09 GMT+8 | Cloned in Docker |
+| [walterwhite-69/Anivexa-API](https://github.com/walterwhite-69/Anivexa-API) | `da5cb81` Restore Pahenime provider and remove AniWaves | 2026-12-12 19:03:01 GMT+8 | Cloned in Docker |
 
 ---
 
