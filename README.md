@@ -13,8 +13,8 @@ A powerful, containerized media service and Telegram integration tool (powered b
 The core of this project runs via a fully automated Docker container. The latest build statistics are tracked and updated automatically on every successful push to the repository.
 
 - **Name:** `arata74/haha`
-- **Version:** `283a121` (latest)
-- **Latest Update:** `2026-12-29 14:22:56 GMT+8`
+- **Version:** `70985b7` (latest)
+- **Latest Update:** `2026-12-30 01:02:37 GMT+8`
 - **Commit:** docs: auto-update Docker build info in README [skip ci]
 
 ---
@@ -44,7 +44,7 @@ This project relies on several key Python packages to handle media streaming, da
 | lxml | 5.1.0 | 2024-01-10 |
 | irc | 20.5.0 | 2024-07-14 |
 | nodriver | 0.50.99 | 2026-10-26 |
-| curl_cffi | 0.17.1 | 2026-12-09 |
+| curl_cffi | 0.18.0 | 2026-12-29 |
 | anipy-api | 3.10.0 | 2026-08-11 |
 | anipy-cli | 3.10.0 | 2026-08-11 |
 | cachetools | 5.3.3 | 2024-02-26 |
